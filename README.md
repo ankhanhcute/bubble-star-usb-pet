@@ -167,6 +167,4 @@ The current Bubble Star pack contains three frames per behavior file. Some frame
 
 Based on [motino101/tamagotchi_hard_drive](https://github.com/motino101/tamagotchi_hard_drive).
 
-Bubble Star artwork was created with AI assistance and adapted into pixel-display assets. The enclosure was designed using Womp.
-
 Original code and assets remain subject to their respective authors' licenses.
