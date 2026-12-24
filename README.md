@@ -8,11 +8,17 @@ Bubble Star eats when you add files, gets upset when you remove them, and become
 
 ## Demo
 
-<!-- Add a photo here, then replace this comment with its path:
-![Bubble Star running on the TFT display](docs/bubble-star.jpg)
--->
-
 Demo video coming soon.
+
+## Enclosure Design
+
+The Bubble Star enclosure was modeled in Womp and designed to house the Raspberry Pi Pico, TFT display, and internal electronics.
+
+<p align="center">
+  <img src="assets/bubble-star-case-front.png" width="31%">
+  <img src="assets/bubble-star-case-back.png" width="31%">
+  <img src="assets/bubble-star-case-side.png" width="31%">
+</p>
 
 ## Features
 
@@ -64,11 +70,11 @@ Disconnect power before changing wiring.
 ```text
 main.py                    Pico firmware
 watcher.py                 Mac file watcher
-art/                       Seven animation files
-case/                      Front shell and back-cover STL files
+art/                       Animation files used by the Pico
+assets/                    Enclosure renders and project images
+Bubble_Star_BIN_Pack/      Bubble Star animation asset pack
 docs/                      Photos and demo materials
 ```
-
 ## Setup
 
 ### 1. Set up the Pico
